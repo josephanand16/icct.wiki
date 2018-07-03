@@ -5,7 +5,7 @@ Files stores in storage devices are usually fragmented. When fragmented informat
 ## 2. Jpeg image corruption caused by corrupt jpeg markers.
 Jpeg markers contain information of the camera make, model resolution, which when corrupt cannot display the jprg image.
 
-## 3. Storage image corruption cased by 'Bit Rot'
+## 3. Storage image corruption caused by 'Bit Rot'
 Bit rot is the slow deterioration in the performance and integrity of data stored on storage media. It is also known by the names bit decay, data rot, data decay and silent corruption.
 
 ## 4. A bit Flip in the bit Depth field of jpeg Metadata
