@@ -28,6 +28,17 @@ Caused due to long exposure and Low ISO speed.
 ## 9. Improper image stitching.
 Improper image stitching can cause objects to go undetected.
 
+# Methods of Data Augmentation.
+
+## 1. Image rotation at different angles
+
+## 2. Applying Sharpening Filters to highlight the corruption.
+
+## 3. Adding a fish eye filter to normal images.
+
+## 4. Image resizing to show the corruption of different sizes.
+
+
 
 
 
