@@ -38,6 +38,7 @@ Improper image stitching can cause objects to go undetected.
 
 ## 4. Image resizing to show the corruption of different sizes.
 
+# Generating Corrupt videos and images using DataMoshing tool:
 
 
 
