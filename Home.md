@@ -31,6 +31,9 @@ Caused due to long exposure and Low ISO speed.
 ### d. Improper image stitching that is used for AR.
 Improper image stitching can cause objects to go undetected.
 
+### e. Corruption due to channel inversion:
+Using BGR instead of RGB. 
+
 # Methods of Data Augmentation.
 
 ## 1. Image rotation at different angles
